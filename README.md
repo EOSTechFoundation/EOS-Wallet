@@ -32,7 +32,7 @@ EOS Wallet is designed to provide users with a straightforward interface and ess
 
 For security reasons, we recommend downloading EOS Wallet exclusively from the following official sources:
 
-- Official website: [eoswallet.org](https://eoswallet.org)
+- Official website: [eoswallet.io](https://eoswallet.io)
 - This GitHub repository and its [Releases](https://github.com/EOSWallet/EOSWallet/releases) section.
 
 Always verify the download URL before installing the application.
