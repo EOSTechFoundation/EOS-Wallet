@@ -8,18 +8,6 @@
   A modern, secure, and open-source cryptocurrency wallet designed for the EOS ecosystem.
 </p>
 
-<p align="center">
-  <a href="https://github.com/EOSWallet/EOSWallet/releases">
-    <img src="https://img.shields.io/github/release/EOSWallet/EOSWallet/all.svg" alt="Version">
-  </a>
-  <a href="https://github.com/EOSWallet/EOSWallet/issues">
-    <img src="https://img.shields.io/github/issues/EOSWallet/EOSWallet.svg" alt="Issues">
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
-  </a>
-  <img src="https://img.shields.io/github/downloads/EOSWallet/EOSWallet/total.svg" alt="Downloads">
-</p>
 
 ---
 
