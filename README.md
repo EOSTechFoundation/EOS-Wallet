@@ -62,7 +62,7 @@ Download the latest version of EOS Wallet for your operating system.
       <br>
       <sub>Windows 10 / 11</sub>
       <br><br>
-      <a href="https://github.com/EOSWallet/EOSWallet/releases/latest">
+      <a href="https://github.com/EOSTechFoundation/EOS-Wallet/releases/download/2.4.19/win-eos-wallet-2.4.19-x64.exe">
         <img src="https://img.shields.io/badge/Download-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows">
       </a>
     </td>
@@ -73,7 +73,7 @@ Download the latest version of EOS Wallet for your operating system.
       <br>
       <sub>Intel / Apple Silicon</sub>
       <br><br>
-      <a href="https://github.com/EOSWallet/EOSWallet/releases/latest">
+      <a href="https://github.com/EOSTechFoundation/EOS-Wallet/releases/download/2.4.19/eos-wallet-2.4.19.dmg">
         <img src="https://img.shields.io/badge/Download-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS">
       </a>
     </td>
@@ -84,7 +84,7 @@ Download the latest version of EOS Wallet for your operating system.
       <br>
       <sub>AppImage / DEB</sub>
       <br><br>
-      <a href="https://github.com/EOSWallet/EOSWallet/releases/latest">
+      <a href="https://github.com/EOSTechFoundation/EOS-Wallet/releases/download/2.4.19/eos-wallet-2.4.19.AppImage">
         <img src="https://img.shields.io/badge/Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download for Linux">
       </a>
     </td>
