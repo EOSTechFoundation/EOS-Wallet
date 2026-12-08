@@ -1,7 +1,5 @@
-# EOS Wallet
-
 <p align="center">
-  <img src="EOSWallet.webp" alt="EOS Wallet Logo" width="220">
+  <img src="eos.png" alt="EOS Wallet Logo" width="220">
 </p>
 
 <h3 align="center">Your EOS. Your Keys. Your Freedom.</h3>
